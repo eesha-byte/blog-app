@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+    transition:0.3s;
+}
+
+body.purple{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+body.blue{
+    background:linear-gradient(135deg,#2193b0,#6dd5ed);
+}
+
+body.green{
+    background:linear-gradient(135deg,#11998e,#38ef7d);
+}
+
+body.sunset{
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+}
+
+body.dark{
+    background:#111;
+}
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    margin:auto;
+    padding:20px;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:2.5rem;
+}
+
+.controls{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+#themeToggle{
+    padding:10px 15px;
+    border-radius:12px;
+}
+
+#themeSelector{
+    border:none;
+    border-radius:12px;
+    padding:10px;
+}
+
+.form-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(20px);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 8px 30px rgba(0,0,0,.2);
+}
+
+input,textarea{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:15px;
+    border-radius:15px;
+    margin-top:15px;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+    min-height:120px;
+}
+
+#addBtn{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border-radius:15px;
+    background:#00c853;
+    color:white;
+    font-size:18px;
+}
+
+#addBtn:hover{
+    transform:scale(1.03);
+}
+
+.search-section{
+    margin-top:20px;
+}
+
+.post{
+    background:white;
+    color:#333;
+    margin-top:20px;
+    padding:20px;
+    border-radius:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:0.3s;
+}
+
+.post:hover{
+    transform:translateY(-5px);
+}
+
+.post img{
+    width:100%;
+    border-radius:20px;
+    margin-top:15px;
+}
+
+.post-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+    flex-wrap:wrap;
+}
+
+.edit-btn{
+    background:orange;
+    color:white;
+    padding:10px 15px;
+    border-radius:12px;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    padding:10px 15px;
+    border-radius:12px;
+}
+
+.like-btn{
+    background:#ff4081;
+    color:white;
+    padding:10px 15px;
+    border-radius:12px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+h1{
+    font-size:2rem;
+}
+
+}
