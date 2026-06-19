@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/posts";
+const API = "http://localhost:5000";
 
 let posts = [];
 let darkMode = false;
